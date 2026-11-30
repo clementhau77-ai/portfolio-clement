@@ -1,0 +1,14 @@
+body:not(.cm-owner) :is(#cm-add,.cm-card-actions,.cm-home-tools,.cm-home-nav,.edit-launch,.edit-panel){display:none!important}
+.cm-manage,.cm-nav-manage{cursor:pointer;font:inherit;background:transparent;color:inherit}
+.cm-manage{border:1px solid #b5a797;border-radius:3px;padding:10px 16px;min-height:44px;color:#544a3e;font-size:14px}
+.cm-nav-manage{border:0;padding:0;white-space:nowrap;font-size:13px;color:#ddd6cc}
+.cm-access-dialog{width:min(460px,calc(100% - 28px));max-height:90dvh;border:0;border-radius:5px;background:#f8f5f0;color:#26221e;padding:26px}
+.cm-access-dialog::backdrop{background:#12100dbd}
+.cm-access-dialog h2{margin:0 0 12px;font:normal 32px/1.1 Georgia,serif;letter-spacing:normal}
+.cm-access-dialog p,.cm-access-dialog label{font:15px/1.5 Arial,sans-serif}
+.cm-access-dialog label{display:grid;gap:6px;font-weight:bold}
+.cm-access-dialog input{width:100%;padding:11px;border:1px solid #a99b8a;border-radius:3px;font:16px Arial}
+.cm-access-dialog .cm-access-note{font-size:13px;color:#665c52}
+.cm-access-dialog button{margin:6px 8px 0 0;padding:10px 14px;min-height:44px;border:1px solid #aa9d8f;border-radius:3px;background:transparent;color:#24211d;cursor:pointer;font:14px Arial}
+.cm-access-dialog [type=submit]{background:#24211d;color:white}.cm-access-dialog [role=status]{color:#804139;margin-bottom:0}
+.cm-access-dialog :focus-visible,.cm-manage:focus-visible,.cm-nav-manage:focus-visible{outline:3px solid #a5754a;outline-offset:2px}
